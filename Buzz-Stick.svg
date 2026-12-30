@@ -6,7 +6,7 @@
    height="89.379997"
    viewBox="0 0 87.38 89.38"
    version="1.1"
-   sodipodi:docname="stick.svg"
+   sodipodi:docname="Buzz-Stick.svg"
    xml:space="preserve"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -34,7 +34,7 @@
      id="defs1"><linearGradient
        id="swatch1"
        inkscape:swatch="solid"><stop
-         style="stop-color:#89cb40;stop-opacity:1;"
+         style="stop-color:#d8f4ff;stop-opacity:1;"
          offset="0"
          id="stop1" /></linearGradient><style
        id="style1">
@@ -86,7 +86,7 @@
          class="cls-2"
          d="M 41.68,2 C 63.6,2 81.37,19.76 81.38,41.68 81.38,63.6 63.62,81.37 41.7,81.38 19.78,81.38 2.01,63.62 2,41.7 2.03,19.79 19.77,2.04 41.68,2 m 0,-2 C 18.66,0 0,18.68 0,41.7 0,64.72 18.68,83.39 41.7,83.38 64.72,83.38 83.37,64.72 83.38,41.7 83.39,18.68 64.72,0 41.7,0 c 0,0 -0.01,0 -0.02,0 z"
          id="path3"
-         style="display:inline;fill:#89cb40;fill-opacity:1" /><g
+         style="display:inline;fill:#d8f4ff;fill-opacity:1" /><g
          class="cls-1"
          id="g4"
          style="display:inline;fill:#282f97;fill-opacity:1" /><g
