@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Layer_1"
+   data-name="Layer 1"
+   width="171.15"
+   height="62.86"
+   viewBox="0 0 171.15 62.86"
+   version="1.1"
+   sodipodi:docname="lb-pressed.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview5"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="14.244815"
+     inkscape:cx="85.574997"
+     inkscape:cy="31.414939"
+     inkscape:window-width="2560"
+     inkscape:window-height="1377"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Layer_1" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .cls-1 {
+        fill: #f2f2f2;
+      }
+
+      .cls-2 {
+        fill: #e5e5e5;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g
+     id="LB_Pressed"
+     data-name="LB Pressed">
+    <g
+       id="g4">
+      <path
+         class="cls-2"
+         d="M166.17,24l.46.19Z"
+         transform="translate(0 0)"
+         id="path2" />
+      <path
+         class="cls-2"
+         d="M165.69,23.72c-5.58-2.88-17.26-13.36-32.81-18.23C108.67-2.07,11.57,39.58,10.9,39.86c-5,7.44-2.21,15.33-10.84,23l-.06,0C33.16,45,99.17,24.75,118.75,28.53c9.12,1.76,19.9,12.09,31.08,24.76l15.85-29.58Z"
+         transform="translate(0 0)"
+         id="path3" />
+      <path
+         class="cls-3"
+         d="M165.69,23.72l.48.25Z"
+         transform="translate(0 0)"
+         id="path4" />
+    </g>
+    <path
+       class="cls-3"
+       d="M150.55,54.1c.24.3.47.57.73.84L167.66,24.4l3.49-6.53c-.34-.07-.68-.13-1-.23s-.68-.19-1-.27l-3.42,6.34L149.83,53.3l.72.8h0"
+       transform="translate(0 0)"
+       id="path5" />
+  </g>
+</svg>
