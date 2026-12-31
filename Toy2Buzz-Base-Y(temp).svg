@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Layer_2"
+   data-name="Layer 2"
+   width="47.38"
+   height="47.38"
+   viewBox="0 0 47.38 47.38"
+   version="1.1"
+   sodipodi:docname="Toy2Buzz-Base-Y.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="25.263824"
+     inkscape:cx="23.670209"
+     inkscape:cy="23.69"
+     inkscape:window-width="2560"
+     inkscape:window-height="1377"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g2" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .cls-1 {
+        fill: #141414;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #fcee21;
+      }
+    </style>
+  </defs>
+  <g
+     id="Layer_1-2"
+     data-name="Layer 1">
+    <g
+       id="g2">
+      <g
+         id="Y">
+        <path
+           class="cls-1"
+           d="m23.69,0c13.08,0,23.69,10.61,23.69,23.69s-10.61,23.69-23.69,23.69S0,36.77,0,23.69,10.61,0,23.69,0h0Z"
+           id="path1"
+           style="fill:#520a51;fill-opacity:1" />
+      </g>
+      <path
+         class="cls-2"
+         d="m26.09,27.85v11h-5v-10.85L11.24,8.53h5.72l6.1,12.65c.18.36.33.73.44,1.12.1.34.17.61.25.83h0c.15-.66.38-1.3.69-1.91l6.38-12.69h5.31l-10.04,19.32Z"
+         id="path2" />
+    </g>
+  </g>
+</svg>
